@@ -24,7 +24,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 <details>
 <summary>Exemples</summary>
 
-```ts
+```json
 [
 	{
 		item_id: 1,
@@ -33,7 +33,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 	}
 ]
 ```
-```ts
+```json
 [
 	{
 		item_id: 1,
@@ -47,7 +47,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 	}
 ]
 ```
-```ts
+```json
 []
 ```
 </details>
