@@ -62,3 +62,4 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 }
 ```
  -->
+# POST items
