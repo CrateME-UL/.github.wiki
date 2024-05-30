@@ -14,11 +14,11 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 **Body**
 ```ts
 [
-  {
-	  item_id: number,
-	  item_name: string,
-	  nb_of_items: number,
-  }
+	{
+		item_id: number,
+		item_name: string,
+		nb_of_items: number,
+	}
 ]
 ```
 <details>
@@ -26,25 +26,25 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 
 ```ts
 [
-  {
-	  item_id: 1,
-	  item_name: "ballon",
-	  nb_of_items: 1,
-  }
+	{
+		item_id: 1,
+		item_name: "ballon",
+		nb_of_items: 1,
+	}
 ]
 ```
 ```ts
 [
-  {
-	  item_id: 1,
-	  item_name: "ballon",
-	  nb_of_items: 1,
-  },
-  {
-	  item_id: 2,
-	  item_name: "hammac",
-	  nb_of_items: 2,
-  }
+	{
+		item_id: 1,
+		item_name: "ballon",
+		nb_of_items: 1,
+	},
+	{
+		item_id: 2,
+		item_name: "hammac",
+		nb_of_items: 2,
+	}
 ]
 ```
 ```ts
