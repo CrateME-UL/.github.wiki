@@ -12,7 +12,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 `200 OK` -> succes
 
 **Body**
-```ts
+```console
 [
 	{
 		item_id: number,
@@ -24,7 +24,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 <details>
 <summary>Exemples</summary>
 
-```ts
+```console
 [
 	{
 		item_id: 1,
@@ -33,7 +33,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 	}
 ]
 ```
-```ts
+```console
 [
 	{
 		item_id: 1,
@@ -47,7 +47,7 @@ As a user, i can fetch all items in the inventory (all places combined) in a lis
 	}
 ]
 ```
-```ts
+```console
 []
 ```
 </details>
