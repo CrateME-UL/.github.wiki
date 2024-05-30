@@ -1,4 +1,4 @@
 Here is the API reference for Crate-Me!
 
-- [items](./items.md)
-- [places](./places.md)
+- [items](https://github.com/CrateME-UL/.github/wiki/items)
+- [places](https://github.com/CrateME-UL/.github/wiki/places)
